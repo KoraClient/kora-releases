@@ -1,11 +1,11 @@
 {
-    "version":  "0.3.0",
-    "notes":  "Kora Launcher 0.3.0: Kora for Minecraft 1.21.11 next to 1.8.9, with its own instance, Fabric mods, Java 21 and updates; 1.8.9 works as before.",
-    "pub_date":  "2026-11-27T20:51:57Z",
+    "version":  "0.3.1",
+    "notes":  "Kora Launcher 0.3.1. Installed launchers update themselves the next time they open; new players can download kora-setup.exe below.\n\n- Kora 1.21.11 runs on Java 25 now, the same Java as Kora 1.8.9 (from Kora 1.21.11 0.1.4). If you play 1.8.9 too, there\u0027s nothing new to download.\n- On Java 25 the launcher leaves out the old -XX:+ZGenerational flag: the garbage collector is the same, and the game no longer warns about it at startup. Instances that kept the old default flags get the new ones.\n- Kora 1.8.9 works as before.",
+    "pub_date":  "2026-11-29T13:27:59Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSak84YThYZittLytuSjA5SVNxa2FlWXpsd1NVTDVwNDd3N2lqMVM3ZGhrM0E4anJKeGpxUkwxNVpoVmxXa3pYMVVydDJheVlPMWdLYVBmSzFMZG92MWw1aFdRV2pIWXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODEyNzE3CWZpbGU6S29yYSBMYXVuY2hlcl8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKUUREU09Dd1g1czF1RHJrRXlPYlVOcjhraGlIbnBCcUNYN3I0amw2c3J4N1NDNVdNZUEvUTJMM3F0TjNzdytvdUdudjVrQ2dzME9KcTRLNUpGcjdHQVE9PQo=",
-                                             "url":  "https://github.com/koraclient/kora-releases/releases/download/launcher-v0.3.0/kora-launcher_0.3.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSak84YThYZittLytHQnhvdzRwUTdYTEtGK0REN09PN0d4WFI5KzZPckJvNFlQNU92M3E5QU03bTF1Y1lTSmlYNDd3TmFRaWNKaVZvanJ3VHFzTHV4OHhueCtvQU5oSlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU4ODc5CWZpbGU6S29yYSBMYXVuY2hlcl8wLjMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjEKMFo1aGtUMUN6YUl2czdPa3J0VkRwOSsrQTlHQ0VPeXZ6ckJtT1d2K3kxOUF0azJzRklNUWM2NXo0RXV4ZVJSSDcyMDM3VHN2RWxjWjhXdW1NV21YRFE9PQo=",
+                                             "url":  "https://github.com/koraclient/kora-releases/releases/download/launcher-v0.3.1/kora-launcher_0.3.1_x64-setup.exe"
                                          }
                   }
 }
