@@ -1,5 +1,5 @@
 {
-    "version":  "0.1.2",
-    "manifest":  "https://github.com/koraclient/kora-releases/releases/download/kora-1.21.11-v0.1.2/manifest.json",
-    "sha256":  "c5f6d17e9c009549ad98ff48b9efd94027ce1e9dc45ce48ba5172d72e4c550ed"
+    "version":  "0.1.3",
+    "manifest":  "https://github.com/koraclient/kora-releases/releases/download/kora-1.21.11-v0.1.3/manifest.json",
+    "sha256":  "fb08faeb8baf0a3f19b587c8699651619c205e31a8030afd899c3a8906106e16"
 }
