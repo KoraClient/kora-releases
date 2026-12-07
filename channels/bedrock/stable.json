@@ -1,5 +1,5 @@
 {
-    "version":  "0.1.0",
-    "manifest":  "https://github.com/koraclient/kora-releases/releases/download/kora-bedrock-v0.1.0/manifest.json",
-    "sha256":  "6d04258d06fe72507b079aa930f192d6f2dd86a003ff80ef42fe219fa706c8e8"
+    "version":  "0.2.0",
+    "manifest":  "https://github.com/koraclient/kora-releases/releases/download/kora-bedrock-v0.2.0/manifest.json",
+    "sha256":  "776d0a61c50690035ea0a1317c238b3c42e86962c33c84c052951254bad7f0f2"
 }
