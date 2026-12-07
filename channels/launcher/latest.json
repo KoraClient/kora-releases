@@ -1,11 +1,11 @@
 {
-    "version":  "0.3.1",
-    "notes":  "Kora Launcher 0.3.1. Installed launchers update themselves the next time they open; new players can download kora-setup.exe below.\n\n- Kora 1.21.11 runs on Java 25 now, the same Java as Kora 1.8.9 (from Kora 1.21.11 0.1.4). If you play 1.8.9 too, there\u0027s nothing new to download.\n- On Java 25 the launcher leaves out the old -XX:+ZGenerational flag: the garbage collector is the same, and the game no longer warns about it at startup. Instances that kept the old default flags get the new ones.\n- Kora 1.8.9 works as before.",
-    "pub_date":  "2026-11-29T13:27:59Z",
+    "version":  "0.4.0",
+    "notes":  "Kora Launcher 0.4.0. Installed launchers update themselves the next time they open; new players can download kora-setup.exe below.\n\n- Minecraft: Bedrock Edition for Windows is here, next to 1.8.9 and 1.21.11. Pick Bedrock in the instance picker and press Launch: Bedrock starts with Kora for Bedrock loaded. Its first Launch installs Kora for Bedrock (1.3 MB).\n- Kora for Bedrock 0.1.0 is its first version: Kora\u0027s wordmark on the title screen, and its panel on Right Shift.\n- Bedrock signs in with your Windows Xbox account by itself. Kora for Bedrock downloads in your Minecraft: Java Edition account\u0027s name, so its first Launch and its updates need that account in the account bar.\n- If Minecraft for Windows is already open, Launch loads Kora into it. Stop closes the game; closing the launcher leaves it running.\n- Bedrock needs Minecraft for Windows installed: if it isn\u0027t, the launcher says so, with the Microsoft Store\u0027s link. For a Bedrock version Kora isn\u0027t ready for yet, the button reads Play without Kora.\n- Kora 1.8.9 and 1.21.11 work as before.",
+    "pub_date":  "2026-12-07T15:30:01Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSak84YThYZittLytHQnhvdzRwUTdYTEtGK0REN09PN0d4WFI5KzZPckJvNFlQNU92M3E5QU03bTF1Y1lTSmlYNDd3TmFRaWNKaVZvanJ3VHFzTHV4OHhueCtvQU5oSlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU4ODc5CWZpbGU6S29yYSBMYXVuY2hlcl8wLjMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjEKMFo1aGtUMUN6YUl2czdPa3J0VkRwOSsrQTlHQ0VPeXZ6ckJtT1d2K3kxOUF0azJzRklNUWM2NXo0RXV4ZVJSSDcyMDM3VHN2RWxjWjhXdW1NV21YRFE9PQo=",
-                                             "url":  "https://github.com/koraclient/kora-releases/releases/download/launcher-v0.3.1/kora-launcher_0.3.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSak84YThYZittL3l4MGYvdnpTMDFsQUZYZEU3emovYzJidGlzeEsyYWZWUXhDcGVVaEIrSFlNcUg3a1RmL3BTcXNjbW9UVmxIVzRhcHg4QjdWNXlpeDZqV3kveTBhTUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3NDAwCWZpbGU6S29yYSBMYXVuY2hlcl8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKcDh4R3JiWmNzUVVzUmdZRStPNFpWdkErczI5dEh6YSt5RzBrTHFScjlDZ2VlYmEwbmVwZzRFQXBXYlNYejZNUDZmdVJuU1lCZ2QwaVNrYmRoZUR2QlE9PQo=",
+                                             "url":  "https://github.com/koraclient/kora-releases/releases/download/launcher-v0.4.0/kora-launcher_0.4.0_x64-setup.exe"
                                          }
                   }
 }
